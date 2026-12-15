@@ -1,0 +1,15 @@
+node_modules/
+.DS_Store
+__MACOSX/
+.codex/
+.claude/
+.skill/
+dist-minitool/
+dist/
+*.zip
+*.log
+.env*
+*.pem
+*.key
+*.p12
+*.mobileprovision
